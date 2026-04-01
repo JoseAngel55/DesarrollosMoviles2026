@@ -40,47 +40,5 @@ class DefaultFirebaseOptions {
     }
   }
 
-  static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyD-ufVGUCXL8y4bA4Vq4Xzrmf5-4L0bCg0',
-    appId: '1:1060857358934:web:6bbddcfe75514a2f5d69f7',
-    messagingSenderId: '1060857358934',
-    projectId: 'desarrollo180326',
-    authDomain: 'desarrollo180326.firebaseapp.com',
-    storageBucket: 'desarrollo180326.firebasestorage.app',
-  );
-
-  static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyC4hIwPP-8IapKZND3JNcOkdRWmRO6fVo4',
-    appId: '1:1060857358934:android:3a03e348d0ec431f5d69f7',
-    messagingSenderId: '1060857358934',
-    projectId: 'desarrollo180326',
-    storageBucket: 'desarrollo180326.firebasestorage.app',
-  );
-
-  static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyDXzd8dhI24o-pQfTA8bCUkMLuKsSesLQ0',
-    appId: '1:1060857358934:ios:1224ef100acfab8c5d69f7',
-    messagingSenderId: '1060857358934',
-    projectId: 'desarrollo180326',
-    storageBucket: 'desarrollo180326.firebasestorage.app',
-    iosBundleId: 'com.example.dman2026',
-  );
-
-  static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyDXzd8dhI24o-pQfTA8bCUkMLuKsSesLQ0',
-    appId: '1:1060857358934:ios:1224ef100acfab8c5d69f7',
-    messagingSenderId: '1060857358934',
-    projectId: 'desarrollo180326',
-    storageBucket: 'desarrollo180326.firebasestorage.app',
-    iosBundleId: 'com.example.dman2026',
-  );
-
-  static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyD-ufVGUCXL8y4bA4Vq4Xzrmf5-4L0bCg0',
-    appId: '1:1060857358934:web:30062566d33704875d69f7',
-    messagingSenderId: '1060857358934',
-    projectId: 'desarrollo180326',
-    authDomain: 'desarrollo180326.firebaseapp.com',
-    storageBucket: 'desarrollo180326.firebasestorage.app',
-  );
-}
+  
+    
